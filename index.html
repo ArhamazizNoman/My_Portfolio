@@ -3,655 +3,812 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Arham Aziz Noman | Business Analyst</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <title>Arham Aziz Noman — Business Analyst &amp; Data Scientist</title>
+  <meta name="description" content="Arham Aziz Noman is a Business Analyst and Data Scientist based in Copenhagen, pursuing an M.Sc. Eng. in Business Analytics at DTU. Portfolio of machine learning, forecasting and business intelligence work." />
+  <meta name="author" content="Arham Aziz Noman" />
+  <link rel="canonical" href="https://arhamaziznoman.github.io/My_Portfolio/" />
+  <meta name="theme-color" content="#0a0c10" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Arham Aziz Noman — Business Analyst &amp; Data Scientist" />
+  <meta property="og:description" content="M.Sc. Eng. Business Analytics at DTU. Turning data into decisions — machine learning, forecasting and business intelligence." />
+  <meta property="og:url" content="https://arhamaziznoman.github.io/My_Portfolio/" />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Arham Aziz Noman — Business Analyst &amp; Data Scientist" />
+  <meta name="twitter:description" content="M.Sc. Eng. Business Analytics at DTU. Turning data into decisions." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0c10'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%2317c9a4' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Arham Aziz Noman",
+    "jobTitle": "Business Analyst",
+    "url": "https://arhamaziznoman.github.io/My_Portfolio/",
+    "email": "mailto:arham.noman.dk@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Copenhagen", "addressCountry": "DK" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Technical University of Denmark (DTU)" },
+      { "@type": "CollegeOrUniversity", "name": "Hajee Mohammad Danesh Science & Technology University" }
+    ],
+    "knowsAbout": ["Business Analytics", "Data Science", "Machine Learning", "Statistics", "Power BI", "Python", "Forecasting"],
+    "sameAs": [
+      "https://www.linkedin.com/in/arham-aziz-noman/",
+      "https://github.com/ArhamazizNoman"
+    ]
+  }
+  </script>
+
+  <!-- Apply saved colour scheme before first paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
 </head>
 <body>
 
-  <!-- NAV -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">Arham<span class="accent">.</span></a>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== ICON SPRITE ===== -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+      <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+      <symbol id="i-trending" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M16 13H8M16 17H8M10 9H8"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><path d="M10 14 21 3"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><path d="M12 15V3"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><polyline points="5 12 12 5 19 12"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="1" width="6" height="11" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v4M8 23h8"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-13h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Primary">
+      <a href="#top" class="nav-logo">Arham<span class="accent">.</span></a>
+
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#publications">Publications</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+
       <div class="nav-actions">
-<a href="Arham Aziz Noman_CV_E.pdf" download class="btn btn-outline btn-sm">Download CV</a>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme">
+          <svg class="icon icon-in-dark" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-in-light" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+
+        <a href="Arham-Aziz-Noman-CV.pdf" download class="btn btn-outline btn-sm nav-cv">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+          <span>Download CV</span>
+        </a>
+
+        <button class="hamburger" id="hamburger" type="button"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
           <span></span><span></span><span></span>
         </button>
       </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-bg">
-      <div class="hero-grid"></div>
-    </div>
+  <main id="main">
 
-    <div class="container hero-two-col">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"><div class="hero-grid"></div></div>
 
-      <!-- LEFT -->
-      <div class="hero-left">
-        <div class="hero-badge reveal">Business Analyst · DTU Copenhagen</div>
-        <h1 class="hero-title reveal">
-          Hi, I'm <span class="accent">Arham</span>
-        </h1>
-        <p class="hero-tagline reveal">Turning data into actionable business insights.</p>
-        <p class="hero-sub reveal">
-          M.Sc. Eng. Business Analytics @ DTU &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; Startup Founder
-        </p>
-        <div class="hero-cta reveal">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-outline">Contact Me</a>
-        </div>
-      </div>
+      <div class="container hero-two-col">
 
-      <!-- RIGHT: career card -->
-      <div class="hero-right reveal">
-        <div class="hero-card">
-          <div class="hero-card-header">
-            <span class="hero-card-icon">📈</span>
-            <span class="hero-card-title">Career Journey</span>
-          </div>
+        <div class="hero-left">
+          <p class="hero-badge reveal">M.Sc. Eng. Business Analytics · DTU Copenhagen</p>
 
-          <div class="hero-timeline">
-            <div class="ht-item">
-              <div class="ht-dot"></div>
-              <div class="ht-body">
-                <span class="ht-date">2019 – 2023</span>
-                <span class="ht-role">B.Sc. Statistics</span>
-                <span class="ht-place">HSTU · CGPA 3.806 / 4.0 (95.15%)</span>
-              </div>
-            </div>
-            <div class="ht-item">
-              <div class="ht-dot"></div>
-              <div class="ht-body">
-                <span class="ht-date">Dec 2023 – Jun 2025</span>
-                <span class="ht-role">Junior Data Analyst</span>
-                <span class="ht-place">Debonair Padding &amp; Quilting Solution Ltd</span>
-              </div>
-            </div>
-            <div class="ht-item">
-              <div class="ht-dot ht-dot-accent"></div>
-              <div class="ht-body">
-                <span class="ht-date">Jul 2024 – Jan 2025</span>
-                <span class="ht-role">Data Analyst &amp; Co-Founder</span>
-                <span class="ht-place">Meow Mesh · meowmesh.com</span>
-              </div>
-            </div>
-            <div class="ht-item ht-item-current">
-              <div class="ht-dot ht-dot-pulse"></div>
-              <div class="ht-body">
-                <span class="ht-date">2025 – Present</span>
-                <span class="ht-role">M.Sc. Eng. Business Analytics</span>
-                <span class="ht-place">Technical University of Denmark (DTU)</span>
-              </div>
-            </div>
-          </div>
+          <h1 class="hero-title reveal" id="hero-title">Arham Aziz&nbsp;<span class="accent">Noman</span></h1>
 
-          <div class="hero-strengths">
-            <span class="hs-tag">📊 Data Analysis</span>
-            <span class="hs-tag">🤖 ML &amp; AI</span>
-            <span class="hs-tag">📈 Power BI</span>
-            <span class="hs-tag">🐍 Python</span>
-            <span class="hs-tag">🎯 KPI Design</span>
-            <span class="hs-tag">🚀 Startup</span>
-          </div>
-        </div>
-      </div>
+          <p class="hero-role reveal">Business Analyst &amp; Data Scientist</p>
 
-    </div>
-
-    <div class="hero-scroll">
-      <div class="scroll-indicator"></div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Who I Am</span>
-        <h2>About Me</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
-            Data is like a puzzle — when analyzed correctly, it reveals powerful insights that
-            drive real impact. With a <strong>B.Sc. in Statistics</strong> and a passion for
-            transforming raw data into strategic decisions, I founded <strong>Meow Mesh</strong>,
-            an e-commerce startup addressing pet care challenges.
+          <p class="hero-sub reveal">
+            I turn operational and commercial data into decisions leaders can act on — combining
+            statistical rigour, machine learning and clear business intelligence.
           </p>
-          <p>
-            This entrepreneurial journey ignited my passion for business problem-solving, shifting
-            my career focus toward understanding and addressing real-world challenges. To strengthen
-            my analytical and strategic skills, I am pursuing an <strong>M.Sc. Eng. in Business
-            Analytics at DTU</strong>.
+
+          <p class="hero-status reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to student positions in Copenhagen · up to 90 hours per month
           </p>
-          <p>
-            Combining analytical expertise with entrepreneurial experience, I thrive on identifying
-            challenges, uncovering insights, and implementing <strong>data-driven solutions</strong>
-            that make a difference.
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="icon icon-arrow-right" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <article class="hero-card">
+            <header class="hero-card-header">
+              <svg class="icon" aria-hidden="true"><use href="#i-trending"/></svg>
+              <h2 class="hero-card-title">Career Journey</h2>
+            </header>
+
+            <ol class="hero-timeline">
+              <li class="ht-item">
+                <span class="ht-dot" aria-hidden="true"></span>
+                <span class="ht-body">
+                  <span class="ht-date">2019 – 2023</span>
+                  <span class="ht-role">B.Sc. (Hons) Statistics</span>
+                  <span class="ht-place">HSTU · CGPA 3.806 / 4.00</span>
+                </span>
+              </li>
+              <li class="ht-item">
+                <span class="ht-dot" aria-hidden="true"></span>
+                <span class="ht-body">
+                  <span class="ht-date">Dec 2023 – Jun 2025</span>
+                  <span class="ht-role">Junior Data Analyst</span>
+                  <span class="ht-place">Debonair Padding &amp; Quilting Solution Ltd</span>
+                </span>
+              </li>
+              <li class="ht-item">
+                <span class="ht-dot ht-dot-accent" aria-hidden="true"></span>
+                <span class="ht-body">
+                  <span class="ht-date">Jul 2024 – Jan 2025</span>
+                  <span class="ht-role">Co-Founder &amp; Data Analyst</span>
+                  <span class="ht-place">Meow Mesh</span>
+                </span>
+              </li>
+              <li class="ht-item ht-item-current">
+                <span class="ht-dot ht-dot-pulse" aria-hidden="true"></span>
+                <span class="ht-body">
+                  <span class="ht-date">2025 – Present</span>
+                  <span class="ht-role">M.Sc. Eng. Business Analytics</span>
+                  <span class="ht-place">Technical University of Denmark</span>
+                </span>
+              </li>
+            </ol>
+
+            <footer class="hero-strengths">
+              <span class="hs-tag">Data Analysis</span>
+              <span class="hs-tag">Machine Learning</span>
+              <span class="hs-tag">Power BI</span>
+              <span class="hs-tag">Python</span>
+              <span class="hs-tag">KPI Design</span>
+              <span class="hs-tag">Forecasting</span>
+            </footer>
+          </article>
+        </div>
+
+      </div>
+
+      <a href="#about" class="hero-scroll" aria-label="Scroll to About section">
+        <span class="scroll-indicator" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Profile</p>
+          <h2 id="about-title">About</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am a business analyst with a <strong>B.Sc. in Statistics</strong> and two years of
+              applied analytics experience across manufacturing and e-commerce. My work sits where
+              statistical modelling meets commercial decision-making: cleaning and structuring raw
+              data, building models that hold up under scrutiny, and translating the result into
+              recommendations a business can act on.
+            </p>
+            <p>
+              In 2024 I co-founded <strong>Meow Mesh</strong>, a pet-care e-commerce venture, where
+              I owned the analytics function — customer segmentation, traffic and conversion
+              tracking, and the KPI framework the team ran on. Building a company from the ground up
+              reframed how I think about analysis: the value is not in the model, it is in the
+              decision it changes.
+            </p>
+            <p>
+              I am now deepening that foundation through an <strong>M.Sc. Eng. in Business Analytics
+              at the Technical University of Denmark</strong>, focusing on predictive modelling,
+              operations research and data engineering.
+            </p>
+
+            <dl class="about-stats">
+              <div class="stat">
+                <dt class="stat-label">Years of experience</dt>
+                <dd class="stat-num">2+</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat-label">B.Sc. CGPA</dt>
+                <dd class="stat-num">3.81<span class="stat-unit">/4.00</span></dd>
+              </div>
+              <div class="stat">
+                <dt class="stat-label">Peer-reviewed paper</dt>
+                <dd class="stat-num">1</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat-label">Languages spoken</dt>
+                <dd class="stat-num">4</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="about-highlights reveal">
+            <article class="highlight-card">
+              <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
+              <h3>End-to-end analytics</h3>
+              <p>From raw data cleaning and feature engineering through to executive-level dashboards and reporting.</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span>
+              <h3>Applied machine learning</h3>
+              <p>Ensemble methods, neural networks and clustering applied to published research and production problems.</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></span>
+              <h3>Commercial ownership</h3>
+              <p>Co-founded an e-commerce venture, led a team of five and set the growth and KPI strategy.</p>
+            </article>
+            <article class="highlight-card">
+              <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span>
+              <h3>International outlook</h3>
+              <p>Four languages, educated in Bangladesh and Denmark, experienced in cross-border commercial contexts.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Capabilities</p>
+          <h2 id="skills-title">Skills &amp; Expertise</h2>
+          <p class="section-lead">
+            Grouped by discipline, with an honest indication of depth rather than an arbitrary percentage.
           </p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-num">2+</span>
-              <span class="stat-label">Years Experience</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">3.806</span>
-              <span class="stat-label">B.Sc. CGPA</span>
-            </div>
-            <div class="stat">
-              <span class="stat-num">1</span>
-              <span class="stat-label">Publication</span>
-            </div>
-          </div>
-        </div>
-        <div class="about-highlights reveal">
-          <div class="highlight-card">
-            <span class="highlight-icon">📊</span>
-            <h4>Data-Driven</h4>
-            <p>End-to-end pipelines from raw data cleaning to executive-level dashboards.</p>
-          </div>
-          <div class="highlight-card">
-            <span class="highlight-icon">🤖</span>
-            <h4>ML &amp; AI</h4>
-            <p>Applied ANN, CNN, LSTM, Random Forest and clustering models in real projects.</p>
-          </div>
-          <div class="highlight-card">
-            <span class="highlight-icon">🚀</span>
-            <h4>Startup Founder</h4>
-            <p>Co-founded Meow Mesh — built analytics, led a team of 5, drove growth strategy.</p>
-          </div>
-          <div class="highlight-card">
-            <span class="highlight-icon">🌍</span>
-            <h4>Global Perspective</h4>
-            <p>4 languages. Educated in Denmark, experienced across international contexts.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">What I Do</span>
-        <h2>Skills &amp; Expertise</h2>
-      </div>
-      <div class="skills-grid">
-
-        <div class="skill-category reveal">
-          <div class="skill-cat-header">
-            <span class="skill-icon">🐍</span>
-            <h3>Data Analysis</h3>
-          </div>
-          <div class="skill-items">
-            <div class="skill-item">
-              <span class="skill-name">Python (NumPy, Pandas, scikit-learn, TensorFlow)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">R (tidyverse, ggplot2)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">SQL</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Excel / SPSS / STATA</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-            </div>
-          </div>
         </div>
 
-        <div class="skill-category reveal">
-          <div class="skill-cat-header">
-            <span class="skill-icon">📈</span>
-            <h3>Visualization</h3>
-          </div>
-          <div class="skill-items">
-            <div class="skill-item">
-              <span class="skill-name">Power BI</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Tableau</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Matplotlib / Seaborn</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Plotly / Dash</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
-            </div>
-          </div>
-        </div>
+        <div class="skills-grid">
 
-        <div class="skill-category reveal">
-          <div class="skill-cat-header">
-            <span class="skill-icon">🤖</span>
-            <h3>Machine Learning &amp; AI</h3>
-          </div>
-          <div class="skill-items">
-            <div class="skill-item">
-              <span class="skill-name">Regression / Classification (LR, DT, KNN, RF)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Deep Learning (ANN, CNN, LSTM, RCNN)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Clustering (K-Means, scikit-learn)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Forecasting (ARIMA, SARIMA, VAR)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-category reveal">
-          <div class="skill-cat-header">
-            <span class="skill-icon">💼</span>
-            <h3>Business &amp; Analytics</h3>
-          </div>
-          <div class="skill-items">
-            <div class="skill-item">
-              <span class="skill-name">KPI Development &amp; Tracking (Google Analytics)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">CRM Tools (Salesforce, HubSpot)</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">E-commerce &amp; Customer Analytics</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-            </div>
-            <div class="skill-item">
-              <span class="skill-name">Business Strategy &amp; Optimisation</span>
-              <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="tech-tags reveal">
-        <span class="tech-tag">pandas</span>
-        <span class="tech-tag">NumPy</span>
-        <span class="tech-tag">scikit-learn</span>
-        <span class="tech-tag">TensorFlow</span>
-        <span class="tech-tag">PyTorch</span>
-        <span class="tech-tag">ARIMA</span>
-        <span class="tech-tag">SARIMA</span>
-        <span class="tech-tag">VAR</span>
-        <span class="tech-tag">SQL</span>
-        <span class="tech-tag">Power BI</span>
-        <span class="tech-tag">Tableau</span>
-        <span class="tech-tag">Google Analytics</span>
-        <span class="tech-tag">Salesforce</span>
-        <span class="tech-tag">HubSpot</span>
-        <span class="tech-tag">Git</span>
-        <span class="tech-tag">SPSS</span>
-        <span class="tech-tag">STATA</span>
-        <span class="tech-tag">C++</span>
-      </div>
-
-      <div class="languages reveal">
-        <h3 class="lang-title">Language Skills</h3>
-        <div class="lang-grid">
-          <div class="lang-item"><span class="lang-flag">🇧🇩</span><span class="lang-name">Bengali</span><span class="lang-level native">Native</span></div>
-          <div class="lang-item"><span class="lang-flag">🇬🇧</span><span class="lang-name">English</span><span class="lang-level fluent">Fluent</span></div>
-          <div class="lang-item"><span class="lang-flag">🇮🇳</span><span class="lang-name">Hindi</span><span class="lang-level beginner">Beginner</span></div>
-          <div class="lang-item"><span class="lang-flag">🇩🇰</span><span class="lang-name">Danish</span><span class="lang-level beginner">Beginner</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">My Work</span>
-        <h2>Projects</h2>
-      </div>
-      <div class="projects-grid">
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">🍃</div>
-            <div class="project-links">
-              <a href="https://github.com/ArhamazizNoman/Kaggle-Leaf-Classification-Challenge" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Kaggle Leaf Classification Challenge</h3>
-          <p class="project-desc">Multi-modal neural network combining CNN with other feature extractors to classify plant species from leaf images. Built with PyTorch on the Kaggle competition dataset.</p>
-          <div class="project-tags">
-            <span>PyTorch</span><span>CNN</span><span>Deep Learning</span><span>Jupyter</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">🎙️</div>
-            <div class="project-links">
-              <a href="https://github.com/ArhamazizNoman/Voice-Clasificatio-Using-ANN" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Voice Classification Using ANN</h3>
-          <p class="project-desc">Automatic audio classification system categorising audio data into classes based on acoustic properties and content. Built and trained an Artificial Neural Network on extracted audio features.</p>
-          <div class="project-tags">
-            <span>Python</span><span>ANN</span><span>Audio Analysis</span><span>Jupyter</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">🎵</div>
-            <div class="project-links">
-              <a href="https://github.com/ArhamazizNoman/Sporty_Song_Clustering_-_Recomendation_System-" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Song Clustering &amp; Recommendation System</h3>
-          <p class="project-desc">Combined audio analysis with unsupervised learning to cluster songs by acoustic characteristics and build a content-based recommendation engine for workout playlists.</p>
-          <div class="project-tags">
-            <span>Python</span><span>K-Means</span><span>Audio Analysis</span><span>Unsupervised ML</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">🧠</div>
-            <div class="project-links">
-              <a href="https://github.com/ArhamazizNoman/Neural-network-from-scratch-using-only-NumPy-" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">Neural Network from Scratch (NumPy Only)</h3>
-          <p class="project-desc">Designed and trained a fully connected feedforward neural network (FFNN) from first principles using only NumPy — no frameworks. Demonstrates deep mathematical understanding of backpropagation.</p>
-          <div class="project-tags">
-            <span>NumPy</span><span>FFNN</span><span>Backpropagation</span><span>From Scratch</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">🚲</div>
-            <div class="project-links">
-              <a href="https://github.com/ArhamazizNoman/City-Bike-Network-Sharing-Clustering-and-Prediction" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-title">City Bike Network — Clustering &amp; Prediction</h3>
-          <p class="project-desc">Investigated how clustering algorithms segment the Citi Bike network spatially. Applied multiple clustering methods to derive operational insights from station usage patterns and predict demand. ⭐ 2 stars.</p>
-          <div class="project-tags">
-            <span>Python</span><span>Clustering</span><span>Spatial Analysis</span><span>Prediction</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">🐱</div>
-            <div class="project-links">
-              <a href="https://meowmesh.com/" target="_blank" rel="noopener" class="project-link" aria-label="Live">🔗</a>
-            </div>
-          </div>
-          <h3 class="project-title">Meow Mesh — E-commerce Analytics</h3>
-          <p class="project-desc">Co-founded pet care e-commerce startup. Built customer segmentation models, tracked website traffic, conversion rates, and engagement metrics. Led team of 5 to develop business strategies and improve operational efficiency.</p>
-          <div class="project-tags">
-            <span>scikit-learn</span><span>Google Analytics</span><span>Segmentation</span><span>Startup</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-top">
-            <div class="project-icon">❤️</div>
-            <div class="project-links">
-              <a href="https://doi.org/10.59125/jst.22111" target="_blank" rel="noopener" class="project-link" aria-label="Paper">🔗</a>
-            </div>
-          </div>
-          <h3 class="project-title">Heart Attack Prediction — Ensemble Learning</h3>
-          <p class="project-desc">Published research boosting heart attack prediction using ensemble methods. Combined Decision Tree, Random Forest, and KNN classifiers to outperform single-model baselines. DOI: 10.59125/jst.22111</p>
-          <div class="project-tags">
-            <span>Python</span><span>Random Forest</span><span>Ensemble</span><span>📄 Published</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="section section-alt" id="experience">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Career</span>
-        <h2>Experience</h2>
-      </div>
-      <div class="timeline">
-
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Data Analyst &amp; Founding Member</h3>
-                <a href="https://meowmesh.com/" target="_blank" rel="noopener" class="timeline-company">Meow Mesh ↗</a>
-              </div>
-              <span class="timeline-date">Jul 2024 – Jan 2025</span>
-            </div>
-            <ul class="timeline-list">
-              <li>Analysed sales data and customer behaviour to optimise marketing strategies.</li>
-              <li>Led a team of 5 to develop business strategies and improve operational efficiency.</li>
-              <li>Implemented customer segmentation models to personalise marketing campaigns.</li>
-              <li>Tracked website traffic, conversion rates, and customer engagement metrics to drive continuous improvements.</li>
+          <article class="skill-category reveal">
+            <header class="skill-cat-header">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+              <h3>Programming &amp; Data Handling</h3>
+            </header>
+            <ul class="skill-items">
+              <li class="skill-item"><span class="skill-name">Python <em>NumPy, pandas, scikit-learn, TensorFlow</em></span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">SQL <em>querying, joins, aggregation</em></span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">R <em>tidyverse, ggplot2</em></span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">Excel, SPSS, STATA</span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">Git &amp; version control</span><span class="tier tier-pro">Proficient</span></li>
             </ul>
-          </div>
-        </div>
+          </article>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Junior Data Analyst</h3>
-                <span class="timeline-company">Debonair Padding &amp; Quilting Solution Ltd</span>
-              </div>
-              <span class="timeline-date">Dec 2023 – Jun 2025</span>
-            </div>
-            <ul class="timeline-list">
-              <li>Analysed sales and production data to identify trends and optimise export strategies.</li>
-              <li>Conducted research on global fashion trends and competitor pricing to support decision-making.</li>
-              <li>Developed automated reports and dashboards to track key performance metrics.</li>
-              <li>Collaborated with cross-functional teams (production, sales, logistics) to enhance operational efficiency.</li>
+          <article class="skill-category reveal">
+            <header class="skill-cat-header">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span>
+              <h3>Business Intelligence &amp; Visualisation</h3>
+            </header>
+            <ul class="skill-items">
+              <li class="skill-item"><span class="skill-name">Power BI <em>modelling, DAX, report design</em></span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">Matplotlib &amp; Seaborn</span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">Tableau</span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">Plotly &amp; Dash</span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">Executive reporting &amp; storytelling</span><span class="tier tier-adv">Advanced</span></li>
             </ul>
-          </div>
-        </div>
+          </article>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>General Secretary</h3>
-                <span class="timeline-company">Statistical Students' Association of HSTU</span>
-              </div>
-              <span class="timeline-date">May 2023 – Mar 2024</span>
-            </div>
-            <ul class="timeline-list">
-              <li>Led student association of statistics department, organising academic events and workshops.</li>
-              <li>Previously served as Assistant General Secretary (Feb 2022 – May 2023).</li>
+          <article class="skill-category reveal">
+            <header class="skill-cat-header">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span>
+              <h3>Statistics &amp; Machine Learning</h3>
+            </header>
+            <ul class="skill-items">
+              <li class="skill-item"><span class="skill-name">Regression &amp; classification <em>LR, DT, KNN, Random Forest</em></span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">Clustering &amp; segmentation <em>K-Means</em></span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">Time-series forecasting <em>ARIMA, SARIMA, VAR</em></span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">Deep learning <em>ANN, CNN, LSTM, R-CNN</em></span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">Experimental design &amp; hypothesis testing</span><span class="tier tier-adv">Advanced</span></li>
             </ul>
-          </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <header class="skill-cat-header">
+              <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <h3>Business &amp; Commercial</h3>
+            </header>
+            <ul class="skill-items">
+              <li class="skill-item"><span class="skill-name">KPI design &amp; tracking <em>Google Analytics</em></span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">E-commerce &amp; customer analytics</span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">Business strategy &amp; process optimisation</span><span class="tier tier-pro">Proficient</span></li>
+              <li class="skill-item"><span class="skill-name">Stakeholder communication</span><span class="tier tier-adv">Advanced</span></li>
+              <li class="skill-item"><span class="skill-name">CRM platforms <em>Salesforce, HubSpot</em></span><span class="tier tier-fam">Familiar</span></li>
+            </ul>
+          </article>
+
         </div>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section class="section" id="education">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Academic Background</span>
-        <h2>Education</h2>
-      </div>
-      <div class="edu-grid">
-
-        <div class="edu-card reveal">
-          <div class="edu-logo">🎓</div>
-          <div class="edu-content">
-            <h3>M.Sc. Eng. in Business Analytics</h3>
-            <span class="edu-school">Technical University of Denmark (DTU)</span>
-            <span class="edu-year">2025 – Ongoing · Copenhagen, Denmark</span>
-            <p>Advanced coursework in predictive modelling, machine learning, data engineering, operations research, and strategic management.</p>
-            <div class="edu-tags">
-              <span>Machine Learning</span><span>Operations Research</span><span>Data Engineering</span><span>Business Strategy</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="edu-card reveal">
-          <div class="edu-logo">📊</div>
-          <div class="edu-content">
-            <h3>B.Sc. (Hons) in Statistics</h3>
-            <span class="edu-school">Hajee Mohammad Danesh Science &amp; Technology University, Dinajpur</span>
-            <span class="edu-year">Graduated 2023 · CGPA: 3.806 / 4.0 &nbsp;(95.15%)</span>
-            <p>Strong foundation in statistical theory, probability, regression analysis, and experimental design. Graduated with top-tier academic performance.</p>
-            <div class="edu-tags">
-              <span>Statistics</span><span>Probability</span><span>Regression Analysis</span><span>R</span><span>SPSS</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PUBLICATIONS & CERTIFICATIONS -->
-  <section class="section section-alt" id="publications">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Research &amp; Credentials</span>
-        <h2>Publications &amp; Certifications</h2>
-      </div>
-      <div class="pub-cert-grid">
-
-        <div class="pub-card reveal">
-          <div class="pub-header">
-            <span class="pub-icon">📄</span>
-            <h3>Publication</h3>
-          </div>
-          <div class="pub-item">
-            <h4>Boosting Heart Attack Prediction Performance: An Ensemble Learning Perspective</h4>
-            <p>Applied ensemble machine learning methods to clinical data, demonstrating superior diagnostic accuracy over single-model approaches.</p>
-            <a href="https://doi.org/10.59125/jst.22111" target="_blank" rel="noopener" class="pub-doi">DOI: 10.59125/jst.22111 ↗</a>
-          </div>
-        </div>
-
-        <div class="cert-card reveal">
-          <div class="pub-header">
-            <span class="pub-icon">🏅</span>
-            <h3>Certifications</h3>
-          </div>
-          <ul class="cert-list">
-            <li><span class="cert-provider">IBM</span>Introduction to Data Science</li>
-            <li><span class="cert-provider">HarvardX</span>Data Science: Probability</li>
-            <li><span class="cert-provider">HarvardX</span>Data Science: Visualization</li>
-            <li><span class="cert-provider">Johns Hopkins</span>R Programming</li>
-            <li><span class="cert-provider">365 Data Science</span>Introduction to Python</li>
-            <li><span class="cert-provider">365 Data Science</span>SQL</li>
-            <li><span class="cert-provider">Fundamentals</span>MS-Excel, MS-Word, SPSS, STATA, C++</li>
+        <div class="tech-block reveal">
+          <h3 class="sub-title">Toolbox</h3>
+          <ul class="tech-tags">
+            <li class="tech-tag">pandas</li>
+            <li class="tech-tag">NumPy</li>
+            <li class="tech-tag">scikit-learn</li>
+            <li class="tech-tag">TensorFlow</li>
+            <li class="tech-tag">PyTorch</li>
+            <li class="tech-tag">ARIMA / SARIMA</li>
+            <li class="tech-tag">VAR</li>
+            <li class="tech-tag">SQL</li>
+            <li class="tech-tag">Power BI</li>
+            <li class="tech-tag">Tableau</li>
+            <li class="tech-tag">Google Analytics</li>
+            <li class="tech-tag">Salesforce</li>
+            <li class="tech-tag">HubSpot</li>
+            <li class="tech-tag">Git</li>
+            <li class="tech-tag">SPSS</li>
+            <li class="tech-tag">STATA</li>
+            <li class="tech-tag">C++</li>
           </ul>
         </div>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-tag">Get In Touch</span>
-        <h2>Contact</h2>
-      </div>
-      <div class="contact-wrapper">
-        <div class="contact-intro reveal">
-          <p>Seeking a student job alongside my studies at DTU. Open to business analytics, data analysis, and data science roles. Available 90 hours/month.</p>
-          <p>Let's talk data.</p>
-        </div>
-        <div class="contact-links reveal">
-          <a href="mailto:arham.noman.dk@gmail.com" class="contact-card">
-            <span class="contact-icon">✉️</span>
-            <div>
-              <span class="contact-label">Email</span>
-              <span class="contact-value">arham.noman.dk@gmail.com</span>
-            </div>
-          </a>
-          <a href="https://www.linkedin.com/in/arham-aziz-noman/" target="_blank" rel="noopener" class="contact-card">
-            <span class="contact-icon">💼</span>
-            <div>
-              <span class="contact-label">LinkedIn</span>
-              <span class="contact-value">linkedin.com/in/arham-aziz-noman</span>
-            </div>
-          </a>
-          <a href="https://github.com/ArhamazizNoman" target="_blank" rel="noopener" class="contact-card">
-            <span class="contact-icon">🐙</span>
-            <div>
-              <span class="contact-label">GitHub</span>
-              <span class="contact-value">github.com/ArhamazizNoman</span>
-            </div>
-          </a>
-          <a href="tel:+4591712574" class="contact-card">
-            <span class="contact-icon">📞</span>
-            <div>
-              <span class="contact-label">Phone</span>
-              <span class="contact-value">+45 91 71 25 74</span>
-            </div>
-          </a>
+        <div class="languages reveal">
+          <h3 class="sub-title">Languages</h3>
+          <ul class="lang-grid">
+            <li class="lang-item"><span class="lang-name">Bengali</span><span class="lang-level native">Native</span></li>
+            <li class="lang-item"><span class="lang-name">English</span><span class="lang-level fluent">Fluent</span></li>
+            <li class="lang-item"><span class="lang-name">Hindi</span><span class="lang-level basic">Basic</span></li>
+            <li class="lang-item"><span class="lang-name">Danish</span><span class="lang-level basic">Basic</span></li>
+          </ul>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Selected Work</p>
+          <h2 id="projects-title">Projects</h2>
+          <p class="section-lead">
+            Applied machine learning, forecasting and commercial analytics. Source code is available on GitHub.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>
+              <span class="project-badge">Published</span>
+            </div>
+            <h3 class="project-title">Heart Attack Prediction with Ensemble Learning</h3>
+            <p class="project-desc">
+              Peer-reviewed study improving heart-attack prediction accuracy by combining Decision Tree,
+              Random Forest and KNN classifiers into an ensemble that outperforms single-model baselines
+              on clinical data.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li><li>Random Forest</li><li>Ensemble Methods</li><li>Healthcare</li>
+            </ul>
+            <a class="project-cta" href="https://doi.org/10.59125/jst.22111" target="_blank" rel="noopener">
+              <span>Read the paper</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></span>
+              <span class="project-badge">Commercial</span>
+            </div>
+            <h3 class="project-title">Meow Mesh — E-commerce Analytics</h3>
+            <p class="project-desc">
+              Built the analytics function for a pet-care e-commerce venture: customer segmentation models,
+              website traffic and conversion tracking, and the KPI framework used to steer marketing spend
+              and operations.
+            </p>
+            <ul class="project-tags">
+              <li>scikit-learn</li><li>Google Analytics</li><li>Segmentation</li><li>KPI Design</li>
+            </ul>
+            <a class="project-cta" href="https://meowmesh.com/" target="_blank" rel="noopener">
+              <span>Visit the site</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            </div>
+            <h3 class="project-title">City Bike Network — Clustering &amp; Demand Prediction</h3>
+            <p class="project-desc">
+              Segmented the Citi Bike station network spatially using several clustering algorithms, then
+              modelled station-level demand to surface operational insights on rebalancing and capacity.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li><li>Clustering</li><li>Spatial Analysis</li><li>Forecasting</li>
+            </ul>
+            <a class="project-cta" href="https://github.com/ArhamazizNoman/City-Bike-Network-Sharing-Clustering-and-Prediction" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>View source</span>
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+            </div>
+            <h3 class="project-title">Kaggle Leaf Classification Challenge</h3>
+            <p class="project-desc">
+              Multi-modal neural network combining a CNN over leaf imagery with tabular shape and texture
+              features to classify plant species, built in PyTorch on the Kaggle competition dataset.
+            </p>
+            <ul class="project-tags">
+              <li>PyTorch</li><li>CNN</li><li>Deep Learning</li><li>Computer Vision</li>
+            </ul>
+            <a class="project-cta" href="https://github.com/ArhamazizNoman/Kaggle-Leaf-Classification-Challenge" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>View source</span>
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+            </div>
+            <h3 class="project-title">Neural Network from Scratch in NumPy</h3>
+            <p class="project-desc">
+              A fully connected feed-forward network implemented from first principles — forward pass,
+              backpropagation and gradient descent written directly in NumPy with no deep-learning framework.
+            </p>
+            <ul class="project-tags">
+              <li>NumPy</li><li>Backpropagation</li><li>Feed-forward NN</li><li>Fundamentals</li>
+            </ul>
+            <a class="project-cta" href="https://github.com/ArhamazizNoman/Neural-network-from-scratch-using-only-NumPy-" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>View source</span>
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-music"/></svg></span>
+            </div>
+            <h3 class="project-title">Song Clustering &amp; Recommendation Engine</h3>
+            <p class="project-desc">
+              Combined audio feature extraction with unsupervised learning to cluster tracks by acoustic
+              profile, then used those clusters to drive a content-based recommender for workout playlists.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li><li>K-Means</li><li>Audio Features</li><li>Recommender Systems</li>
+            </ul>
+            <a class="project-cta" href="https://github.com/ArhamazizNoman/Sporty_Song_Clustering_-_Recomendation_System-" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>View source</span>
+            </a>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span>
+            </div>
+            <h3 class="project-title">Voice Classification with Neural Networks</h3>
+            <p class="project-desc">
+              Audio classification pipeline that extracts acoustic features from raw recordings and trains
+              an artificial neural network to sort samples into content-based categories.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li><li>ANN</li><li>Signal Processing</li><li>Classification</li>
+            </ul>
+            <a class="project-cta" href="https://github.com/ArhamazizNoman/Voice-Clasificatio-Using-ANN" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>View source</span>
+            </a>
+          </article>
+
+        </div>
+
+        <div class="section-foot reveal">
+          <a href="https://github.com/ArhamazizNoman" target="_blank" rel="noopener" class="btn btn-outline">
+            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+            <span>See all repositories</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Career</p>
+          <h2 id="experience-title">Experience</h2>
+        </div>
+
+        <ol class="timeline">
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="timeline-content">
+              <header class="timeline-header">
+                <div>
+                  <h3>Co-Founder &amp; Data Analyst</h3>
+                  <a href="https://meowmesh.com/" target="_blank" rel="noopener" class="timeline-company">
+                    Meow Mesh
+                    <svg class="icon icon-xs" aria-hidden="true"><use href="#i-external"/></svg>
+                  </a>
+                </div>
+                <span class="timeline-date">Jul 2024 – Jan 2025</span>
+              </header>
+              <ul class="timeline-list">
+                <li>Led a team of five in setting business strategy and improving day-to-day operational efficiency.</li>
+                <li>Built customer segmentation models that allowed marketing campaigns to be personalised by segment.</li>
+                <li>Analysed sales and customer-behaviour data to prioritise marketing spend across channels.</li>
+                <li>Established the tracking framework for website traffic, conversion rate and customer engagement, and reported against it.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="timeline-content">
+              <header class="timeline-header">
+                <div>
+                  <h3>Junior Data Analyst</h3>
+                  <span class="timeline-company">Debonair Padding &amp; Quilting Solution Ltd</span>
+                </div>
+                <span class="timeline-date">Dec 2023 – Jun 2025</span>
+              </header>
+              <ul class="timeline-list">
+                <li>Analysed sales and production data to identify trends and refine export strategy.</li>
+                <li>Developed automated reports and dashboards tracking the company's key performance metrics.</li>
+                <li>Researched global fashion trends and competitor pricing to support commercial decision-making.</li>
+                <li>Worked across production, sales and logistics teams to remove bottlenecks and improve throughput.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <article class="timeline-content">
+              <header class="timeline-header">
+                <div>
+                  <h3>General Secretary</h3>
+                  <span class="timeline-company">Statistical Students' Association, HSTU</span>
+                </div>
+                <span class="timeline-date">May 2023 – Mar 2024</span>
+              </header>
+              <ul class="timeline-list">
+                <li>Led the statistics department's student association, organising academic events and workshops.</li>
+                <li>Previously served as Assistant General Secretary from February 2022 to May 2023.</li>
+              </ul>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Academic Background</p>
+          <h2 id="education-title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+
+          <article class="edu-card reveal">
+            <span class="edu-logo"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+            <div class="edu-content">
+              <h3>M.Sc. Eng. in Business Analytics</h3>
+              <p class="edu-school">Technical University of Denmark (DTU)</p>
+              <p class="edu-year">2025 – present · Copenhagen, Denmark</p>
+              <p>
+                Advanced coursework in predictive modelling, machine learning, data engineering,
+                operations research and strategic management.
+              </p>
+              <ul class="edu-tags">
+                <li>Machine Learning</li><li>Operations Research</li><li>Data Engineering</li><li>Business Strategy</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-logo"><svg class="icon" aria-hidden="true"><use href="#i-activity"/></svg></span>
+            <div class="edu-content">
+              <h3>B.Sc. (Hons) in Statistics</h3>
+              <p class="edu-school">Hajee Mohammad Danesh Science &amp; Technology University</p>
+              <p class="edu-year">Graduated 2023 · CGPA 3.806 / 4.00 · Dinajpur, Bangladesh</p>
+              <p>
+                Foundation in statistical theory, probability, regression analysis and experimental
+                design, graduating in the top tier of the cohort.
+              </p>
+              <ul class="edu-tags">
+                <li>Statistical Theory</li><li>Probability</li><li>Regression Analysis</li><li>R</li><li>SPSS</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESEARCH & CREDENTIALS ===== -->
+    <section class="section section-alt" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Research &amp; Credentials</p>
+          <h2 id="research-title">Publications &amp; Certifications</h2>
+        </div>
+
+        <div class="pub-cert-grid">
+
+          <article class="pub-card reveal">
+            <header class="pub-header">
+              <span class="pub-icon"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg></span>
+              <h3>Publication</h3>
+            </header>
+            <div class="pub-item">
+              <h4>Boosting Heart Attack Prediction Performance: An Ensemble Learning Perspective</h4>
+              <p class="pub-meta">Journal of Science and Technology · 2023</p>
+              <p>
+                Applied ensemble machine-learning methods to clinical data, demonstrating higher
+                diagnostic accuracy than comparable single-model approaches.
+              </p>
+              <a href="https://doi.org/10.59125/jst.22111" target="_blank" rel="noopener" class="pub-doi">
+                <span>DOI: 10.59125/jst.22111</span>
+                <svg class="icon icon-xs" aria-hidden="true"><use href="#i-external"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <header class="pub-header">
+              <span class="pub-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg></span>
+              <h3>Certifications</h3>
+            </header>
+            <ul class="cert-list">
+              <li><span class="cert-provider">IBM</span><span>Introduction to Data Science</span></li>
+              <li><span class="cert-provider">HarvardX</span><span>Data Science: Probability</span></li>
+              <li><span class="cert-provider">HarvardX</span><span>Data Science: Visualization</span></li>
+              <li><span class="cert-provider">Johns Hopkins</span><span>R Programming</span></li>
+              <li><span class="cert-provider">365 Data Science</span><span>Introduction to Python</span></li>
+              <li><span class="cert-provider">365 Data Science</span><span>SQL</span></li>
+              <li><span class="cert-provider">Fundamentals</span><span>MS Excel, MS Word, SPSS, STATA, C++</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Get in Touch</p>
+          <h2 id="contact-title">Contact</h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-intro reveal">
+            <p>
+              I am currently looking for a student position alongside my studies at DTU — business
+              analytics, data analysis or data science, up to 90 hours per month. I am also happy to
+              talk about collaborations, thesis projects or anything data-related.
+            </p>
+          </div>
+
+          <div class="contact-links reveal">
+            <a href="mailto:arham.noman.dk@gmail.com" class="contact-card">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <span class="contact-body">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">arham.noman.dk@gmail.com</span>
+              </span>
+            </a>
+            <a href="https://www.linkedin.com/in/arham-aziz-noman/" target="_blank" rel="noopener" class="contact-card">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+              <span class="contact-body">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">/in/arham-aziz-noman</span>
+              </span>
+            </a>
+            <a href="https://github.com/ArhamazizNoman" target="_blank" rel="noopener" class="contact-card">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></span>
+              <span class="contact-body">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/ArhamazizNoman</span>
+              </span>
+            </a>
+            <a href="tel:+4591712574" class="contact-card">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <span class="contact-body">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+45 91 71 25 74</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="contact-foot reveal">
+            <a href="Arham-Aziz-Noman-CV.pdf" download class="btn btn-primary">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              <span>Download CV (PDF)</span>
+            </a>
+            <p class="contact-location">
+              <svg class="icon icon-xs" aria-hidden="true"><use href="#i-pin"/></svg>
+              Copenhagen, Denmark
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
   <footer class="footer">
     <div class="container footer-inner">
       <span class="nav-logo">Arham<span class="accent">.</span></span>
-      <p>© 2025 Arham Aziz Noman · Copenhagen, Denmark</p>
-      <a href="#hero" class="back-top">↑ Top</a>
+      <p>© <span id="year">2026</span> Arham Aziz Noman · Copenhagen, Denmark</p>
+      <a href="#top" class="back-top">
+        <svg class="icon icon-xs" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+        <span>Back to top</span>
+      </a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
