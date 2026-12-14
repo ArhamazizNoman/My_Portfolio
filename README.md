@@ -45,6 +45,8 @@ python3 -m http.server 8000
 The site is static and can be hosted anywhere. For GitHub Pages, enable Pages in the
 repository settings and serve from the root of the default branch.
 
+The site is published at <https://arhamaziznoman.github.io/My_Portfolio/> (the path is case-sensitive).
+
 ## Contact
 
 - Email — [arham.noman.dk@gmail.com](mailto:arham.noman.dk@gmail.com)
