@@ -1,37 +1,11 @@
 /* =========================================================
    Arham Aziz Noman — Portfolio
-   Progressive enhancement: theme, navigation, scroll reveal
+   Progressive enhancement: navigation, scroll reveal
    ========================================================= */
 (function () {
   'use strict';
 
-  var root = document.documentElement;
   var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ===== THEME TOGGLE ===== */
-  var themeToggle = document.getElementById('theme-toggle');
-
-  function applyTheme(theme) {
-    root.setAttribute('data-theme', theme);
-    var meta = document.querySelector('meta[name="theme-color"]:not([media])');
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#ffffff' : '#0a0c10');
-    if (themeToggle) {
-      themeToggle.setAttribute(
-        'aria-label',
-        theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'
-      );
-    }
-  }
-
-  applyTheme(root.getAttribute('data-theme') || 'dark');
-
-  if (themeToggle) {
-    themeToggle.addEventListener('click', function () {
-      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-      applyTheme(next);
-      try { localStorage.setItem('theme', next); } catch (e) { /* storage unavailable */ }
-    });
-  }
 
   /* ===== MOBILE NAVIGATION ===== */
   var hamburger = document.getElementById('hamburger');

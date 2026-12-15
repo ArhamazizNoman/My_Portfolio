@@ -9,8 +9,8 @@ Denmark (DTU) in Copenhagen.
 | File | Purpose |
 | --- | --- |
 | `index.html` | Site markup, metadata and inline SVG icon sprite |
-| `style.css` | Design tokens, layout and components (light and dark themes) |
-| `script.js` | Theme toggle, navigation, scroll reveal and active-section tracking |
+| `style.css` | Design tokens, layout and components (dark theme) |
+| `script.js` | Navigation, scroll reveal and active-section tracking |
 | `Arham-Aziz-Noman-CV.pdf` | Downloadable CV |
 
 No build step, no dependencies. The only external request is the Google Fonts stylesheet.
@@ -26,12 +26,10 @@ python3 -m http.server 8000
 
 ## Design notes
 
-- **Themes** — colour is driven entirely by CSS custom properties. Dark is the default;
-  the light palette is defined under `:root[data-theme="light"]`. The preference is read
-  from `localStorage`, falling back to `prefers-color-scheme`, and is applied before first
-  paint by a small inline script to avoid a flash of the wrong theme.
+- **Theme** — the site is dark-only. Colour is driven entirely by CSS custom properties on
+  `:root`, and `color-scheme: dark` keeps form controls and scrollbars dark too.
 - **Icons** — a single inline `<symbol>` sprite in `index.html`, stroked with `currentColor`
-  so icons inherit the surrounding text colour in both themes. No icon font, no CDN.
+  so icons inherit the surrounding text colour. No icon font, no CDN.
 - **Accessibility** — skip link, landmark elements, labelled sections, `aria-expanded` on the
   mobile menu, visible focus rings, and a full `prefers-reduced-motion` fallback that disables
   animation and reveals all content immediately.

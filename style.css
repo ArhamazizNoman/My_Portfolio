@@ -3,8 +3,9 @@
    Design tokens, layout and components
    ========================================================= */
 
-/* ===== DESIGN TOKENS — DARK (default) ===== */
+/* ===== DESIGN TOKENS (dark only) ===== */
 :root {
+  color-scheme: dark;
   --accent:        #17c9a4;
   --accent-hover:  #2ee0ba;
   --accent-soft:   rgba(23, 201, 164, 0.12);
@@ -35,46 +36,6 @@
 
   --nav-h: 66px;
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-/* ===== DESIGN TOKENS — LIGHT ===== */
-:root[data-theme="light"] {
-  --accent:        #0a8f76;
-  --accent-hover:  #077563;
-  --accent-soft:   rgba(10, 143, 118, 0.09);
-  --accent-line:   rgba(10, 143, 118, 0.24);
-  --on-accent:     #ffffff;
-
-  --bg:            #ffffff;
-  --bg-alt:        #f5f7fa;
-  --bg-card:       #ffffff;
-  --bg-inset:      #f2f5f9;
-
-  --border:        #e2e7ef;
-  --border-strong: #cbd3e0;
-
-  --text:          #10141c;
-  --text-muted:    #55607a;
-  --text-dim:      #737e96;
-
-  --nav-bg:        rgba(255, 255, 255, 0.86);
-  --shadow:        0 12px 36px rgba(16, 24, 40, 0.10);
-  --shadow-card:   0 2px 12px rgba(16, 24, 40, 0.06);
-}
-
-/* No-JS fallback: respect the OS preference when no theme is set */
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) {
-    --accent: #0a8f76; --accent-hover: #077563;
-    --accent-soft: rgba(10,143,118,0.09); --accent-line: rgba(10,143,118,0.24);
-    --on-accent: #ffffff;
-    --bg: #ffffff; --bg-alt: #f5f7fa; --bg-card: #ffffff; --bg-inset: #f2f5f9;
-    --border: #e2e7ef; --border-strong: #cbd3e0;
-    --text: #10141c; --text-muted: #55607a; --text-dim: #737e96;
-    --nav-bg: rgba(255,255,255,0.86);
-    --shadow: 0 12px 36px rgba(16,24,40,0.10);
-    --shadow-card: 0 2px 12px rgba(16,24,40,0.06);
-  }
 }
 
 /* ===== RESET & BASE ===== */
@@ -243,10 +204,6 @@ button { font: inherit; color: inherit; }
   border-color: var(--accent-line);
   background: var(--accent-soft);
 }
-
-/* Show the sun in dark mode, the moon in light mode */
-:root[data-theme="light"] .icon-in-dark,
-:root:not([data-theme="light"]) .icon-in-light { display: none; }
 
 .hamburger {
   display: none;
@@ -1480,6 +1437,7 @@ button { font: inherit; color: inherit; }
   .hero-cta { flex-direction: column; align-items: stretch; }
   .hero-cta .btn { width: 100%; }
   .hero-status { align-items: flex-start; line-height: 1.5; }
+  .hero-status .status-dot { margin-top: 0.4em; }
   .skill-item { flex-direction: column; align-items: flex-start; gap: 8px; }
   .timeline-header { flex-direction: column; gap: 10px; }
   .cert-provider { min-width: 0; }
